@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Nguyen Tien Dat</h1>
-<h3 align="center">Data Analyst / Data Scientist Intern | Final-year IT Student @ HUIT</h3>
+<h3 align="center">Data Analyst / Data Engineering / Data Scientist Intern | Final-year IT Student @ HUIT</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/ngtiendat2306"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
