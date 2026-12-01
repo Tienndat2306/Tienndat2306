@@ -42,14 +42,12 @@
 **Statistics & Experimentation**
 ![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/-statsmodels-4051B5?style=flat)
-`Hypothesis Testing` `A/B Testing` `Power Analysis` `Uplift Modeling` `Probability Calibration`
 
 **Big Data & Data Engineering**
 ![Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
 ![Flink](https://img.shields.io/badge/-Flink-E6526F?style=flat&logo=apacheflink&logoColor=white)
 ![Parquet](https://img.shields.io/badge/-Parquet-50ABF1?style=flat&logo=apacheparquet&logoColor=white)
-`Medallion Architecture` `ETL / ELT` `Data Quality Gates` `Dimensional Modeling`
 
 **Visualization & BI**
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
@@ -111,8 +109,6 @@ Predictive analytics pipeline on **3 million U.S. domestic flight records** (201
 
 **Ho Chi Minh City University of Industry and Trade (HUIT)**
 Bachelor of Information Technology — Data Science | 2023 – 2027
-
-🏅 Excellent Academic Scholarship, Semester 2, 2024–2025 · 🗣️ English: TOEIC 825
 
 ---
 
