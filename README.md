@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Final-year **Information Technology (Data Science)** student at **Ho Chi Minh City University of Industry and Trade (HUIT)**, GPA **3.66 / 4.0**
+- 🎓 Final-year **Information Technology (Data Science)** student at **Ho Chi Minh City University of Industry and Trade (HUIT)**
 - 🧠 Building **end-to-end machine learning pipelines** on large-scale data: EDA → leakage-safe feature engineering → model benchmarking → probability calibration → explainability
 - 🏗️ Hands-on with **data engineering**: Medallion Lakehouse with PySpark and Airflow, ETL, data quality gates, and dimensional modeling
 - 📊 Interested in **experimentation and statistics**: A/B testing, hypothesis testing, uplift modeling
@@ -110,7 +110,7 @@ Predictive analytics pipeline on **3 million U.S. domestic flight records** (201
 ### 🎓 Education
 
 **Ho Chi Minh City University of Industry and Trade (HUIT)**
-Bachelor of Information Technology — Data Science | 2023 – 2027 | GPA 3.66 / 4.0
+Bachelor of Information Technology — Data Science | 2023 – 2027
 
 🏅 Excellent Academic Scholarship, Semester 2, 2024–2025 · 🗣️ English: TOEIC 825
 
