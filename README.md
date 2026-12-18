@@ -1,118 +1,155 @@
 <h1 align="center">Nguyen Tien Dat</h1>
-<h3 align="center">Data Science / Data Engineering Intern | Final-year IT (Data Science) Student @ HUIT</h3>
-
 <p align="center">
-  <a href="https://linkedin.com/in/ngtiendat2306"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:datnguyen23062005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Tienndat2306&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+  <strong>Data Science / Data Engineering Intern</strong><br>
+  Final-year IT (Data Science) Student @ HUIT
 </p>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=2000&color=4B90DB&center=true&vCenter=true&width=520&lines=Building+reliable+data+pipelines;Developing+end-to-end+ML+systems;Turning+data+into+actionable+insights" alt="Building reliable data pipelines, developing ML systems, and turning data into insights" />
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ngtiendat2306"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:datnguyen23062005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Tienndat2306&label=Profile%20views&color=64748b&style=flat-square" alt="Profile views"/>
+</p>
 ---
-
-### 🚀 About Me
-
-- 🎓 Final-year **Information Technology (Data Science)** student at **Ho Chi Minh City University of Industry and Trade (HUIT)**
-- 🧠 Building **end-to-end machine learning pipelines** on large-scale data: EDA → leakage-safe feature engineering → model benchmarking → probability calibration → explainability
-- 🏗️ Hands-on with **data engineering**: Medallion Lakehouse with PySpark and Airflow, ETL, data quality gates, and dimensional modeling
-- 📊 Interested in **experimentation and statistics**: A/B testing, hypothesis testing, uplift modeling
-- 🔎 Looking for a **Data Science Intern** or **Data Engineer Intern** position
-- 📫 Reach me at **datnguyen23062005@gmail.com**
-
+About Me
+Final-year Information Technology (Data Science) student at Ho Chi Minh City University of Industry and Trade (HUIT).
+Building end-to-end data pipelines with ingestion, ETL, orchestration, data quality checks, and dimensional modeling.
+Developing machine learning systems from EDA and leakage-safe feature engineering to benchmarking, calibration, explainability, and deployment.
+Interested in scalable data platforms, recommendation systems, applied ML, and statistical experimentation.
+Open to Data Engineer Intern and Data Science Intern opportunities.
+Featured Projects
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Tienndat2306/CineMatch">CineMatch: Self-Updating Movie &amp; TV Recommendation Platform</a></h3>
+      <p><em>Personal project · Data Engineering &amp; Recommendation Systems</em></p>
+      <ul>
+        <li>Built daily and weekly Airflow pipelines ingesting TMDB, IMDb, and MovieLens into a Bronze/Silver/Gold PostgreSQL warehouse, with Pydantic validation, payload hashing, and quarantined invalid records.</li>
+        <li>Modeled the warehouse with dbt: <strong>12 models, 22 data tests</strong>, an SCD Type 2 snapshot, and freshness checks; resumable backfills reached <strong>2,370 embedded titles</strong>.</li>
+        <li>Served hybrid recommendations via pgvector HNSW search and item-based collaborative filtering, exposed through FastAPI, containerized with Docker Compose and tested in GitHub Actions CI.</li>
+      </ul>
+      <p><sub><strong>Stack:</strong> Python · Airflow · dbt · PostgreSQL · pgvector · FastAPI · Docker</sub></p>
+      <p><a href="https://github.com/Tienndat2306/CineMatch"><img src="https://img.shields.io/badge/View%20repository-374151?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View CineMatch repository"/></a></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Tienndat2306/Sentiment_Analysis_of_Online_Product_Reviews">Sentiment Analysis of Online Product Reviews on Tiki and Lazada</a></h3>
+      <p><em>Personal project · Lakehouse &amp; NLP</em></p>
+      <ul>
+        <li>Built a PySpark and Delta Lake Medallion Lakehouse processing <strong>225,659</strong> Vietnamese e-commerce reviews; implemented normalization, deduplication, and data quality gates.</li>
+        <li>Created a Gold fact table and <strong>5 data marts</strong>, with <strong>2 Airflow DAGs</strong> defined. Used Delta Lake MERGE, time travel, schema evolution, and Z-ORDER optimization.</li>
+        <li>Flagged <strong>5,419</strong> star-versus-text conflicts with PhoBERT and Gemini; LinearSVC reached <strong>92.33% accuracy</strong> and 0.7845 Macro-F1. Delivered a FastAPI/ECharts dashboard, prediction API, tests, and CI.</li>
+      </ul>
+      <p><sub><strong>Stack:</strong> Python · PySpark · Delta Lake · Airflow · Scikit-learn · PhoBERT · FastAPI · Docker</sub></p>
+      <p><a href="https://github.com/Tienndat2306/Sentiment_Analysis_of_Online_Product_Reviews"><img src="https://img.shields.io/badge/View%20repository-374151?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Sentiment_Analysis_of_Online_Product_Reviews repository"/></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <h3><a href="https://github.com/Tienndat2306/aeolus-gate-optimization">Flight Delay Prediction &amp; Aircraft Gate Reassignment (Predict-then-Optimize)</a></h3>
+      <p><em>Bachelor thesis · Team of 3 · My scope: EDA, feature architecture &amp; prediction models</em></p>
+      <ul>
+        <li>Analyzed <strong>54.7M</strong> U.S. flights (2016–2024) across 320 airports from Aeolus (NeurIPS 2025) using DuckDB; joined hourly Meteostat weather and stored partitioned Parquet.</li>
+        <li>Designed a <strong>61-feature</strong>, four-tier architecture with a T−2h cutoff, leakage audit, and temporal train/validation/test split (2016–22 / 2023 / 2024).</li>
+        <li>Benchmarked Logistic Regression, Random Forest, XGBoost, and Stacking on 5M rows (delay ≥15 min); Optuna-tuned XGBoost achieved <strong>0.659 ROC-AUC</strong> on a 300K-flight 2024 holdout.</li>
+        <li>Isotonic Regression improved ECE from <strong>7.71% to 1.42%</strong>; explained predictions via TreeSHAP and fed calibrated risk into the team-built CP-SAT optimizer, validated on 1,500 Atlanta flights.</li>
+      </ul>
+      <p><sub><strong>Stack:</strong> Python · DuckDB · Parquet · Scikit-learn · XGBoost · Optuna · SHAP</sub></p>
+      <p><a href="https://github.com/Tienndat2306/aeolus-gate-optimization"><img src="https://img.shields.io/badge/View%20repository-374151?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View aeolus-gate-optimization repository"/></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Tienndat2306/Deepfake_Detection">Deepfake Detection using EfficientNet-B4 + Transformer</a></h3>
+      <p><em>Personal project · Computer Vision</em></p>
+      <ul>
+        <li>Unified <strong>13,692 processed face images</strong> from FaceForensics++, DFDC, and Celeb-DF.</li>
+        <li>Implemented MediaPipe BlazeFace cropping, multi-frame classification, focal loss, and a Transformer temporal head.</li>
+        <li>Achieved <strong>0.977 validation ROC-AUC</strong>; deployed as a Flask web demo.</li>
+      </ul>
+      <p><sub><strong>Stack:</strong> Python · PyTorch · EfficientNet-B4 · Transformer · Flask</sub></p>
+      <p><a href="https://github.com/Tienndat2306/Deepfake_Detection"><img src="https://img.shields.io/badge/View%20repository-374151?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Deepfake_Detection repository"/></a></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Tienndat2306/Flight_Delay_Analytics">Flight Delay Analytics and Prediction using Machine Learning</a></h3>
+      <p><em>Personal project · Predictive Analytics &amp; BI</em></p>
+      <ul>
+        <li>Analyzed <strong>3 million</strong> U.S. domestic flight records (2019–2023) using data preparation, EDA, and clustering.</li>
+        <li>Built Random Forest, XGBoost, and LightGBM models with SHAP-based interpretation.</li>
+        <li>Created an interactive Power BI dashboard for delay trends, airline/airport performance, and geography.</li>
+      </ul>
+      <p><sub><strong>Stack:</strong> Python · Pandas · Scikit-learn · XGBoost · LightGBM · SHAP · Power BI</sub></p>
+      <p><a href="https://github.com/Tienndat2306/Flight_Delay_Analytics"><img src="https://img.shields.io/badge/View%20repository-374151?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Flight_Delay_Analytics repository"/></a></p>
+    </td>
+  </tr>
+</table>
+Tech Stack
+Programming & Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square)
+Data Engineering
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Flink](https://img.shields.io/badge/Flink-E6526F?style=flat-square&logo=apacheflink&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=flat-square)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white)
+![PyArrow](https://img.shields.io/badge/PyArrow-4B5563?style=flat-square)
+Data Science & ML
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-006ACC?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-4B5563?style=flat-square)
+![Optuna](https://img.shields.io/badge/Optuna-1F77B4?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-4B5563?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+Statistics & Experimentation
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square)
+Visualization & BI
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+Development & MLOps
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-4B5563?style=flat-square&logo=flask&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ---
-
-### 🛠️ Tech Stack
-
-**Programming & Databases**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
-![NoSQL](https://img.shields.io/badge/-NoSQL-47A248?style=flat&logo=mongodb&logoColor=white)
-
-**Data Science & ML**
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/-XGBoost-006ACC?style=flat)
-![LightGBM](https://img.shields.io/badge/-LightGBM-9ACD32?style=flat)
-![Optuna](https://img.shields.io/badge/-Optuna-1F77B4?style=flat)
-![SHAP](https://img.shields.io/badge/-SHAP-FF0051?style=flat)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-
-**Statistics & Experimentation**
-![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
-![statsmodels](https://img.shields.io/badge/-statsmodels-4051B5?style=flat)
-
-**Big Data & Data Engineering**
-![Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
-![Flink](https://img.shields.io/badge/-Flink-E6526F?style=flat&logo=apacheflink&logoColor=white)
-![Parquet](https://img.shields.io/badge/-Parquet-50ABF1?style=flat&logo=apacheparquet&logoColor=white)
-
-**Visualization & BI**
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![ECharts](https://img.shields.io/badge/-ECharts-AA344D?style=flat&logo=apacheecharts&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
-
+GitHub Activity
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Tienndat2306&amp;theme=github-dark&amp;hide_border=true&amp;area=true"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tienndat2306&amp;theme=github-light&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" width="100%"/>
+  </picture>
+</p>
+<!-- The snake images are generated by .github/workflows/snake.yml. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tienndat2306/Tienndat2306/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Tienndat2306/Tienndat2306/output/github-contribution-grid-snake.svg" alt="Animated snake eating GitHub contribution squares" width="100%"/>
+  </picture>
+</p>
 ---
-
-### 📌 Featured Projects
-
-#### ✈️ [Flight Delay Prediction and Aircraft Gate Reassignment (Predict-then-Optimize)](https://github.com/Tienndat2306/aeolus-gate-optimization)
-*Bachelor thesis, team of 3. My part: EDA, feature architecture, and prediction models.*
-- EDA with **DuckDB** on the Aeolus dataset (NeurIPS 2025): **54.7M** U.S. flights (2016–2024) across 320 airports, joined with hourly Meteostat weather and stored as partitioned Parquet
-- Designed a **61-feature**, 4-tier feature architecture with a T−2h prediction cutoff, a leakage audit, and a temporal Train/Val/Test split (2016–22 / 2023 / 2024)
-- Benchmarked Logistic Regression, Random Forest, XGBoost, and Stacking on 5M rows (delay ≥15 min); Optuna-tuned XGBoost reached **0.659 ROC-AUC** on a 300K-flight 2024 holdout
-- Calibrated probabilities with Isotonic Regression (**ECE 7.71% → 1.42%**) and explained them with TreeSHAP; the calibrated risk fed a team-built CP-SAT gate optimizer, validated on 1,500 Atlanta flights
-- `Python` `DuckDB` `Parquet` `Scikit-learn` `XGBoost` `Optuna` `SHAP`
-
-#### 🧪 [A/B Testing and Uplift Modeling on a Randomized Email Experiment](https://github.com/Tienndat2306/uplift-ab-testing-email)
-Analysis of a randomized email marketing experiment (64,000 customers, Hillstrom MineThatData dataset) from data-quality checks to a targeting decision.
-- Validated the experiment (sample-ratio-mismatch test, covariate balance) and estimated treatment effects with Holm-corrected tests and bootstrap confidence intervals: visit rate **+6.1 pp** (95% CI [5.5, 6.6])
-- Built T- and S-learner uplift models (LightGBM) and simulated targeting policies under cost assumptions: selective targeting pays off only when the cost per email approaches break-even
-- `Python` `SciPy` `statsmodels` `LightGBM`
-
-#### 🏗️ [Sentiment Analysis of Online Product Reviews on Tiki and Lazada](https://github.com/Tienndat2306/Sentiment_Analysis_of_Online_Product_Reviews)
-End-to-end Lakehouse and ML pipeline for Vietnamese e-commerce reviews.
-- **Medallion (Bronze, Silver, Gold)** architecture with PySpark, processing **225,659** reviews stored as Parquet
-- Silver ETL with Unicode normalization, deduplication, and automated **data quality gates**; Gold fact table and **5 data marts**, orchestrated by **2 Airflow DAGs**
-- Labeled reviews with PhoBERT and Gemini (5,419 star-versus-text conflicts flagged); LinearSVC reached **92.33% accuracy** and **0.7845 Macro-F1**, benchmarked against Spark MLlib
-- FastAPI and ECharts dashboard with 5 tabs and a live prediction API
-- `Python` `PySpark` `Spark MLlib` `Airflow` `Parquet` `PhoBERT` `FastAPI`
-
-#### 🕵️ [Deepfake Detection using EfficientNet-B4 + Transformer](https://github.com/Tienndat2306/Deepfake_Detection)
-End-to-end deepfake video detection system combining EfficientNet-B4 with a Transformer temporal head.
-- Unified corpus of **13,692 processed face images** from FaceForensics++, DFDC, and Celeb-DF
-- MediaPipe BlazeFace face-cropping, multi-frame classification, focal loss training
-- **0.977 validation ROC-AUC**, deployed as an interactive Flask web demo
-- `Python` `PyTorch` `EfficientNet-B4` `Transformer` `Flask`
-
-#### 📊 [Flight Delay Analytics and Prediction using Machine Learning](https://github.com/Tienndat2306/Flight_Delay_Analytics)
-Predictive analytics pipeline on **3 million U.S. domestic flight records** (2019–2023).
-- Data preparation, EDA, and clustering to uncover delay patterns across airlines, airports, and seasons
-- Random Forest, XGBoost, and LightGBM models with SHAP-based interpretability
-- Interactive **Power BI** dashboard for delay trends, airline and airport performance, and geographic visualization
-- `Python` `Pandas` `Scikit-learn` `XGBoost` `LightGBM` `SHAP` `Power BI`
-
----
-
-### 🎓 Education
-
-**Ho Chi Minh City University of Industry and Trade (HUIT)**
-Bachelor of Information Technology — Data Science | 2023 – 2027
-
----
-
-### 📫 Let's Connect
-
-- ✉️ [datnguyen23062005@gmail.com](mailto:datnguyen23062005@gmail.com)
-- 💼 [linkedin.com/in/ngtiendat2306](https://linkedin.com/in/ngtiendat2306)
+Education
+Ho Chi Minh City University of Industry and Trade (HUIT)  
+Bachelor of Information Technology — Data Science | 2023–2027  
+GPA: 3.66 / 4.0 · TOEIC: 825  
+Excellent Academic Scholarship — Semester 2, 2024–2025
+Let's Connect
+Email: datnguyen23062005@gmail.com
+LinkedIn: linkedin.com/in/ngtiendat2306
