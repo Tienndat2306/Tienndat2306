@@ -4,7 +4,7 @@
   Final-year Information Technology (Data Science) student at HUIT
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3500&amp;pause=1400&amp;color=4B90DB&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=30&amp;lines=Data+Engineering+%7C+Machine+Learning;Building+reliable+data+pipelines" alt="Data engineering and machine learning"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3500&amp;pause=1400&amp;color=4B90DB&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=30&amp;lines=Data+Engineering+%7C+Machine+Learning;Building+reliable+data+pipelines" alt="Data engineering and Data scientist"/>
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ngtiendat2306"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
