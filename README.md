@@ -14,7 +14,6 @@
 <h2>About Me</h2>
 <p>Building end-to-end data pipelines and machine learning systems, with a focus on reliable data platforms, recommendation systems and applied ML.</p>
 <p><strong>HUIT</strong> · Bachelor of Information Technology (Data Science), 2023–2027<br/>
-<strong>GPA:</strong> 3.66/4.0 · <strong>TOEIC:</strong> 825</p>
 
 <h2>Featured Projects</h2>
 <table>
