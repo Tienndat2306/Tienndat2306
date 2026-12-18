@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Nguyen Tien Dat</h1>
+<h1 align="center">Nguyen Tien Dat</h1>
 <h3 align="center">Data Science / Data Engineering Intern | Final-year IT (Data Science) Student @ HUIT</h3>
 
 <p align="center">
