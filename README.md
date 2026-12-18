@@ -9,9 +9,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ngtiendat2306"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:datnguyen23062005@gmail.com"><img src="https://img.shields.io/badge/Email-475569?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
-</p><h2>About Me</h2>
+</p>
+
+<h2>About Me</h2>
 <p>Building end-to-end data pipelines and machine learning systems, with a focus on reliable data platforms, recommendation systems and applied ML.</p>
 <p><strong>HUIT</strong> · Bachelor of Information Technology (Data Science), 2023–2027<br/>
+<strong>GPA:</strong> 3.66/4.0 · <strong>TOEIC:</strong> 825</p>
+
+<h2>Featured Projects</h2>
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -25,7 +30,8 @@
       <h3><a href="https://github.com/Tienndat2306/Sentiment_Analysis_of_Online_Product_Reviews">E-commerce Sentiment Lakehouse</a></h3>
       <p><sub>Data Engineering · NLP</sub></p>
       <p>Medallion Lakehouse and sentiment pipeline for Vietnamese product reviews.</p>
-      <p><strong>225,659</strong> reviews · <strong>5</strong> data marts · <strong>92.33%</strong> accuracy</p>
+      <p><strong>225,659</strong> reviews · <strong>7</strong> data marts · <strong>5,472</strong> rating-text conflicts<br/>
+      <strong>92.33%</strong> accuracy · <strong>0.7845</strong> Macro-F1 (holdout)</p>
       <p><code>PySpark</code> <code>Delta Lake</code> <code>Airflow</code> <code>PhoBERT</code> <code>FastAPI</code></p>
     </td>
   </tr>
@@ -47,14 +53,16 @@
       <p><code>PyTorch</code> <code>Transformer</code> <code>Flask</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tienndat2306/Flight_Delay_Analytics">Flight Delay Analytics</a></h3>
-      <p><sub>Predictive Analytics · Business Intelligence</sub></p>
-      <p>Flight delay modeling and interactive Power BI dashboard.</p>
-      <p><strong>3M</strong> U.S. flight records</p>
-      <p><code>Scikit-learn</code> <code>XGBoost</code> <code>SHAP</code> <code>Power BI</code></p>
+      <h3><a href="https://github.com/Tienndat2306/Fraud_Detetion_with_Apache_Flink">Real-Time Fraud Detection</a></h3>
+      <p><sub>Data Engineering · Stream Processing · Team project</sub></p>
+      <p>Stateful Kafka–Flink prototype with event-time windows, CEP, checkpoints and live alerts.</p>
+      <p><strong>2,000</strong> synthetic transactions · <strong>85.45%</strong> precision · <strong>62.23%</strong> F1</p>
+      <p><code>Java</code> <code>Kafka</code> <code>Flink</code> <code>Docker</code></p>
     </td>
   </tr>
-</table><h2>Tech Stack</h2>
+</table>
+
+<h2>Tech Stack</h2>
 <p><strong>Languages &amp; Databases</strong><br/>
   <img src="https://img.shields.io/badge/Python-334155?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQL-334155?style=flat-square" alt="SQL"/>
@@ -81,7 +89,9 @@
   <img src="https://img.shields.io/badge/Docker-334155?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"/>
-</p><h2>GitHub Contributions</h2>
+</p>
+
+<h2>GitHub Contributions</h2>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tienndat2306/Tienndat2306/output/github-contribution-grid-snake-dark.svg"/>
