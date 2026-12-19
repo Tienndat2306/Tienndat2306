@@ -12,8 +12,21 @@
 </p>
 
 <h2>About Me</h2>
-<p>Building end-to-end data pipelines and machine learning systems, with a focus on reliable data platforms, recommendation systems and applied ML.</p>
-<p><strong>HUIT</strong> · Bachelor of Information Technology (Data Science), 2023–2027<br/>
+
+<p>
+  I'm a final-year Data Science student passionate about
+  <strong>Data Engineering, Machine Learning and Applied Data Science</strong>.
+  I enjoy building end-to-end data systems, from designing reliable
+  data pipelines and scalable data architectures to developing,
+  evaluating and deploying machine learning models.
+</p>
+
+<p>
+  My projects span <strong>big data processing, real-time streaming,
+  recommendation systems, predictive modeling and optimization</strong>,
+  with a strong emphasis on data quality, reproducibility and
+  solving real-world problems.
+</p>
 
 <h2>Featured Projects</h2>
 <table>
